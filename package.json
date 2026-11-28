@@ -1,0 +1,23 @@
+{
+  "name": "intern-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production-ready Intern Attendance & Task Management System for ~1000 interns",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "audit": "npm --prefix server audit --omit=dev && npm --prefix client audit --omit=dev",
+    "benchmark": "npm --prefix server run benchmark",
+    "load-test": "npm --prefix server run load-test",
+    "probe:webinargg": "npm --prefix server run probe:webinargg"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

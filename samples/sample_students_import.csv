@@ -1,0 +1,8 @@
+name,internId,phone,email,track
+Tanvi Deshpande,PSK/INT/2026/#101,9876501001,tanvi.d@example.com,Python Full Stack
+Kabir Sen,PSK/INT/2026/#102,+91 9876501002,kabir.sen@example.com,MERN Stack
+Sanya Mirza,PSK/INT/2026/#103,9876501003,sanya.m@example.com,Python Full Stack
+Devansh Mehta,PSK/INT/2026/#104,9876501004,devansh.m@example.com,MERN Stack
+Zoya Khan,PSK/INT/2026/#105,9876501005,zoya.k@example.com,Python Full Stack
+Invalid Track Row,PSK/INT/2026/#106,9876501006,invalid.track@example.com,Data Science
+Invalid Phone Row,PSK/INT/2026/#107,12345,invalid.phone@example.com,MERN Stack

@@ -1,0 +1,48 @@
+{
+  "name": "intern-management-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/scripts/seed.js",
+    "benchmark": "node src/scripts/benchmark1000.js",
+    "load-test": "node src/scripts/load-test.js",
+    "probe:webinargg": "node src/scripts/probe-webinargg.js",
+    "lint": "eslint src/ tests/",
+    "test": "node --test tests/*.test.js"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "file-type": "^22.3.0",
+    "fuse.js": "^7.0.0",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "luxon": "^3.5.0",
+    "multer": "^2.5.0",
+    "node-cron": "^4.6.0",
+    "papaparse": "^5.7.1",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.35.5",
+    "socket.io": "^4.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-security": "^4.2.1",
+    "globals": "^17.14.0",
+    "socket.io-client": "^4.8.4"
+  }
+}
